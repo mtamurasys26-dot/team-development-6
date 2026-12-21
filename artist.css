@@ -173,3 +173,45 @@ header p {
   header h1 { font-size: 2rem; }
   .artist-grid.headliner-grid { grid-template-columns: 1fr; }
 }
+
+@charset "UTF-8";
+
+body {
+  margin: 0;
+  background: #05080d;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #05080d;
+  padding: 10px 30px;
+}
+
+.header a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo img {
+  height: 60px;
+  border-radius: 50%;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.slash {
+  color: #00d4ff;
+}
+
+.ticket-btn {
+  background: #00d4ff;
+  color: #05080d;
+  padding: 10px 20px;
+}
